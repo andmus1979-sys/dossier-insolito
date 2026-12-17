@@ -13,3 +13,6 @@ Per le storie nuove usare `modelli/motore`: un file per storia (m33, a13, s16), 
 - Niente foto, volti riconoscibili, marchi, musica o testi altrui. Figure stilizzate e audio originale.
 - Niente dettagli intimi o su salute mentale. Rispetto per vittime e familiari.
 - Casi con processi aperti o colpevoli presunti: esclusi.
+
+## Calendario
+Un contenuto al giorno alle 18:00: un giorno il carosello, il giorno dopo il Reel della stessa storia.

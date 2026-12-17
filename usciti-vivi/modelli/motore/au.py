@@ -21,7 +21,7 @@ def note(f,d,a=.01,dec=1.,h=(1,.4,.15)):
 def pad(f,t0,t1,g):
     d=t1-t0; q=np.arange(int(d*sr))/sr; e=np.minimum(1,q/1.1)*np.minimum(1,(d-q)/1.1)
     add(t0,e*sum(np.sin(2*np.pi*f*m*q*(1+dt)+p)*k for m,k in((1,1),(2,.35),(3,.12)) for dt,p in((.0015,0),(-.0015,1))),g)
-tr={'m33':1.0,'a13':2**(2/12),'s16':2**(-2/12)}[N]; mi=[(73.4,110,146.8,174.6),(58.3,87.3,116.5,174.6),(65.4,98,130.8,155.6),(73.4,110,164.8)]; ma=[(87.3,130.8,174.6,220),(98,146.8,196,246.9),(73.4,110,146.8,185)]
+tr={'m33':1.0,'a13':2**(2/12),'s16':2**(-2/12),'an72':2**(1/12),'ok13':2**(-3/12),'ada23':2**(3/12)}[N]; mi=[(73.4,110,146.8,174.6),(58.3,87.3,116.5,174.6),(65.4,98,130.8,155.6),(73.4,110,164.8)]; ma=[(87.3,130.8,174.6,220),(98,146.8,196,246.9),(73.4,110,146.8,185)]
 a=0;m=0
 while a<11:
     b=min(11,a+1 if a in maj or a+1 in maj else a+2); C_=ma[m%3] if a in maj else mi[m%4]; m+=1
@@ -29,7 +29,7 @@ while a<11:
     a=b
 q=np.arange(int(.35*sr))/sr; kick=np.sin(2*np.pi*(48*q+6*(1-np.exp(-q*30))))*np.exp(-q/.09); b=0
 bk,bt=A_['boom']; B=ST[bk]+bt; quiet=lambda x: B-.3<x<B+1.5 or any(A[k]<x<A[k+1] for k in still)
-step={'m33':.42,'a13':.375,'s16':.46}[N]; i=0
+step={'m33':.42,'a13':.375,'s16':.46,'an72':.43,'ok13':.48,'ada23':.45}[N]; i=0
 D=np.array([293.7,349.2,440,523.3,440,349.2])*tr; G=np.array([349.2,440,523.3,698.5,523.3,440])*tr
 while b<T-2:
     if not quiet(b):
@@ -38,8 +38,8 @@ while b<T-2:
     elif i%2==0 and not(B-.3<b<B+1.5): add(b,note(D[(i//2)%6]/2,2,.01,.9),.05)
     i+=1; b+=step
 for s in ST[1:]: q=np.arange(int(.6*sr))/sr; add(s-.12,bp(r.normal(0,1,len(q)),500,3800)*np.sin(np.pi*q/.6)**2,.2)
-q=np.arange(int(2.6*sr))/sr; add(B,np.sin(2*np.pi*(38*q+7*(1-np.exp(-q*18))))*np.exp(-q/.45)*1.1+bp(r.normal(0,1,len(q)),90,1600)*np.exp(-q/.28),.8)
-if N!='a13':
+q=np.arange(int(2.6*sr))/sr; add(B,np.sin(2*np.pi*(38*q+7*(1-np.exp(-q*18))))*np.exp(-q/.45)*1.1+bp(r.normal(0,1,len(q)),90,1600)*np.exp(-q/.28),A_.get('bg',.8))
+if N not in('a13','ada23'):
     for k in range(14): z=np.arange(int(.12*sr))/sr; add(B+.1+r.uniform(0,1.5),bp(r.normal(0,1,len(z)),300,2600)*np.exp(-z/.02),.5*r.uniform(.3,1),r.uniform(-1,1))
 if 'rumble' in A_: d=A[A_['rumble']+1]-A[A_['rumble']]; z=np.arange(int(d*sr))/sr; add(A[A_['rumble']],bp(r.normal(0,1,len(z)),40,700)*np.minimum(1,np.maximum(0,z-.25)/.4)*np.minimum(1,(d-z)/.5),.75)
 for k,o,typ in A_['hits']:

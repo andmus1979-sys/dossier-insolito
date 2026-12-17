@@ -19,6 +19,30 @@ a13=("Apollo 13",{"s3":"0B1430"},[
 ("s8",2.5,390,GOLD,CREAM,"Il nastro adesivo","L’anidride carbonica sale. I filtri di riserva sono quadrati, gli attacchi rotondi. Da terra spiegano come adattarli con plastica e nastro adesivo.",None,0),
 ("s7",1.5,330,GOLD,CREAM,"Freddo e sete","Per risparmiare energia spengono quasi tutto. Si scende fino a 3 gradi, con un bicchiere d’acqua al giorno. In tre perdono 14 chili.",None,0),
 ("s10",1.6,300,RD,INK,"A casa","Girano dietro la Luna, a 400.171 km da noi: un record durato fino al 2026. Il 17 aprile scendono nel Pacifico. Vivi tutti e tre.","Tu saliresti su un razzo?|Fonti: NASA, Wikipedia, Space Center Houston",0)]),
+an72=("Ande 1972",{"s4":"0B1430","s6":"24384F","s8":"2F5F8A"},[
+("s1",1.0,290,CREAM,CREAM,"72 giorni|tra le Ande,|nella neve.","13 ottobre 1972. Storia vera.",None,1),
+("s2",1.5,420,RD,INK,"Il volo","13 ottobre 1972. Un aereo con 45 persone va dall’Uruguay al Cile. A bordo ci sono i ragazzi di una squadra di rugby, con amici e parenti.",None,0),
+("s4",1.5,480,GOLD,CREAM,"La neve","L’aereo cade sulle Ande, a oltre 3.600 metri. Di notte si arriva a 30 gradi sotto zero. Dopo otto giorni le ricerche si fermano: lo sentono alla radio.",None,0),
+("s6",1.1,420,GOLD,CREAM,"La valanga","Il 29 ottobre una valanga travolge l’aereo e uccide otto persone. Il cibo è finito da giorni. Per non morire, si nutrono dei compagni morti.",None,0),
+("s8",1.5,440,GOLD,CREAM,"In cammino","Il 12 dicembre partono in tre. Vizintín torna indietro, così il cibo basta per gli altri due. Parrado e Canessa camminano per dieci giorni.",None,0),
+("s9",1.5,400,RD,INK,"L’uomo a cavallo","Oltre un fiume vedono Sergio Catalán, un mandriano cileno. L’acqua copre le voci, così si lanciano un biglietto legato a un sasso. Lui corre a chiamare aiuto.",None,0),
+("s10",1.6,390,CREAM,INK,"Vivi in 16","Il 22 e 23 dicembre gli elicotteri salvano gli altri 14. Dei 45 che erano a bordo, tornano a casa in 16.","Tu saresti partito a piedi?|Fonti: National Geographic, Il Post, Wikipedia",0)]),
+ok13=("Harrison Okene",{"s2":"1A2F4A"},[
+("s1",1.0,330,CREAM,CREAM,"60 ore|in fondo|al mare.","Harrison Okene, 2013. Storia vera.",None,1),
+("s2",1.3,480,GOLD,CREAM,"L’onda","26 maggio 2013, al largo della Nigeria. Prima dell’alba il mare grosso ribalta un rimorchiatore con 12 persone a bordo. Harrison Okene, 29 anni, è il cuoco.",None,0),
+("s3",2.4,480,GOLD,CREAM,"Trenta metri","La nave affonda e si ferma sul fondale, a testa in giù. L’acqua trascina Harrison da una stanza all’altra, al buio.",None,0),
+("s5",1.5,400,GOLD,CREAM,"La bolla d’aria","In una cabina è rimasta dell’aria: uno spazio alto poco più di un metro. Con dei pannelli di legno si fa una zattera, per stare fuori dall’acqua fredda.",None,0),
+("s8",1.9,560,GOLD,CREAM,"La mano","Dopo due giorni e mezzo arrivano i sommozzatori, per recuperare i corpi. Uno vede una mano nell’acqua. La mano afferra la sua.",None,0),
+("s9",1.5,520,RD,INK,"Altre 60 ore","Non può tornare subito in superficie: il cambio di pressione potrebbe ucciderlo. Passa altre 60 ore in una camera iperbarica.",None,0),
+("s11",1.5,460,GOLD,CREAM,"E poi?","Gli altri 11 a bordo sono morti. Harrison aveva giurato di stare lontano dal mare. Due anni dopo è diventato sommozzatore.","Tu saresti tornato in acqua?|Fonti: BBC, The Guardian, Il Post, ExplorersWeb",0)]),
+ada23=("Ada Blackjack",{"s5":"3F5A70"},[
+("s1",1.0,330,CREAM,CREAM,"Sola|nell’Artico,|con un gatto.","Ada Blackjack, 1923. Storia vera.",None,1),
+("s2",1.5,400,RD,INK,"L’isola","Settembre 1921. Quattro esploratori e Ada Blackjack, una sarta dell’Alaska, sbarcano sull’isola di Wrangel. Con loro c’è una gatta, Vic.",None,0),
+("s3",1.5,480,GOLD,CREAM,"Perché è partita","Ada deve cucire i vestiti di pelliccia. Ha accettato perché le servono soldi per curare suo figlio. Il contratto è di un anno.",None,0),
+("s5",1.5,500,GOLD,CREAM,"In tre","Dopo circa un anno il cibo finisce. A gennaio 1923 tre uomini partono sul ghiaccio verso la Siberia, per cercare aiuto. Nessuno li rivedrà più.",None,0),
+("s6",1.5,500,GOLD,CREAM,"L’ultimo compagno","Con lei resta Lorne Knight, malato di scorbuto. Ada lo cura per mesi. Lui muore il 23 giugno. Ora sull’isola ci sono solo lei e la gatta.",None,0),
+("s8",1.5,500,GOLD,CREAM,"Da sola","Ada ha imparato a mettere le trappole per le volpi e a tenere lontani gli orsi polari. Si è cucita anche una giacca di pelle di renna.",None,0),
+("s10",1.5,360,CREAM,INK,"La nave","Ad agosto 1923 arriva la nave Donaldson e le trova vive, lei e Vic. Con i soldi guadagnati, Ada porta il figlio a farsi curare.","Tu avresti resistito da solo?|Fonti: National Park Service, History, Atlas Obscura, Wikipedia",0)]),
 s16=("Shackleton",{"s3":"2A4A68","s8":"2F5472"},[
 ("s1",1.0,330,CREAM,CREAM,"28 uomini|senza nave,|tra i ghiacci.","Ernest Shackleton, 1915. Storia vera.",None,1),
 ("s2",2.6,360,RD,INK,"La trappola","Ernest Shackleton vuole attraversare l’Antartide via terra. A gennaio 1915 il ghiaccio blocca la sua nave, l’Endurance, prima dello sbarco.",None,0),
@@ -28,7 +52,7 @@ s16=("Shackleton",{"s3":"2A4A68","s8":"2F5472"},[
 ("s8",1.5,480,GOLD,CREAM,"A piedi","Sono sbarcati sul lato opposto dell’isola. In tre attraversano le montagne: 36 ore di marcia fino alla stazione baleniera di Stromness.",None,0),
 ("s9",2.4,370,RD,INK,"Nessuno indietro","Il ghiaccio ferma tre tentativi. Il 30 agosto 1916 la nave cilena Yelcho raggiunge i 22 rimasti. I 28 dell’Endurance sono tutti vivi.","Tu saresti partito?|Fonti: Royal Geographical Society, Burke Museum, Wikipedia",0)]))
 name,VE,P=ALL[N]; VE={getattr(v,k):x for k,x in VE.items()}; P=[(getattr(v,p[0]),)+p[1:] for p in P]; out=f"../consegna/Carosello {name}"; os.makedirs(out,exist_ok=True); ims=[]
-v.TX=640; v.lines=off; v.days=off; v.text=off
+v.TX=640; v.GX=470; v.HY=92; v.lines=off; v.days=off; v.text=off
 def wrap(c,s,z,w):
     v.font(c,z,False); L=[];l=""
     for q in s.split():
@@ -49,10 +73,10 @@ for i,(f,t,oy,ch,cb,head,body,last,cov) in enumerate(P):
                 z-=2
             txt(c,h,84,y,z,ch); y+=112
         for l in wrap(c,body,44,900): txt(c,l,86,y-22,44,cb,1,False); y+=56
-        SC=INK if N=="s16" else CREAM; txt(c,"Scorri",86,1270,44,SC); c.move_to(240,1255); c.line_to(318,1255); c.move_to(294,1235); c.line_to(318,1255); c.line_to(294,1275); c.set_line_width(7); c.set_source_rgb(*SC); c.stroke()
+        SC=INK if N in("s16","an72","ada23") else CREAM; txt(c,"Scorri",86,1270,44,SC); c.move_to(240,1255); c.line_to(318,1255); c.move_to(294,1235); c.line_to(318,1255); c.line_to(294,1275); c.set_line_width(7); c.set_source_rgb(*SC); c.stroke()
     else:
         txt(c,head,84,142,76,ch); y=212
         for l in wrap(c,body,42,915): txt(c,l,86,y,42,cb,1,False); y+=55
-        if last: q,fo=last.split("|"); txt(c,q,84,y+38,62,ch); txt(c,fo,86,1300,30,CREAM,.85,False)
+        if last: q,fo=last.split("|"); txt(c,q,84,y+38,62,ch); txt(c,fo,86,1300,30,INK if N=='an72' else CREAM,.85,False)
     a=np.frombuffer(s.get_data(),np.uint8).reshape(H,W,4)[:,:,:3]; a=cv2.subtract(cv2.add(a,v.GP[:H]),v.GN[:H]); cv2.imwrite(f"{out}/{name} {i+1}.jpg",a,[1,95]); ims.append(cv2.resize(a,(432,540),interpolation=cv2.INTER_AREA))
 ims.append(np.zeros_like(ims[0])); cv2.imwrite(f"car_{N}.png",np.vstack([np.hstack(ims[:4]),np.hstack(ims[4:])]))

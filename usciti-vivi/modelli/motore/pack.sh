@@ -7,4 +7,4 @@ ffmpeg -v error -y -ss 2.6 -i $d/reel.mp4 -frames:v 1 -q:v 2 $d/copertina.jpg
 for i in 1 2 3 4 5 6 7; do cp "../consegna/Carosello $n/$n $i.jpg" $d/$i.jpg; done
 ffprobe -v error -show_entries format=duration,size -of csv=p=0 $d/reel.mp4; }
 cd /home/claude/dossier-insolito && git pull -q --ff-only; cd /home/claude/uv
-go m33 minatori-cile-2010 "Minatori Cile"; go a13 apollo-13-1970 "Apollo 13"; go s16 shackleton-1916 "Shackleton"
+go an72 ande-1972 "Ande 1972"; go ok13 harrison-okene-2013 "Harrison Okene"; go ada23 ada-blackjack-1923 "Ada Blackjack"
