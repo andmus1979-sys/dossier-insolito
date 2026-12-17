@@ -123,9 +123,9 @@ def frame(c,t):
         if q>.01:
             s=1-.08*math.exp(-((u-1.75)/.09)**2)+(.02*math.sin(u*8) if tap else 0)
             c.save();at(c,540,1370,q*s);w,h,r=370,105,50
-            for dx,col in((14,K),(0,(Y if not tap else P))):
+            for dx,col in((14,K),(0,Y)):
                 c.new_path();c.arc(w-r+dx,-h+r+dx,r,-1.5708,0);c.arc(w-r+dx,h-r+dx,r,0,1.5708);c.arc(-w+r+dx,h-r+dx,r,1.5708,3.1416);c.arc(-w+r+dx,-h+r+dx,r,3.1416,4.7124);c.close_path();ink(c,col,15)
-            txt(c,"SEGUICI!" if not tap else "CI SEI!",0,52,B,156,K);c.restore()
+            txt(c,"SEGUICI!",0,52,B,156,K);c.restore()
             if tap:
                 v=u-1.75
                 for i in range(14):
