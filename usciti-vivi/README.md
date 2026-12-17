@@ -3,7 +3,10 @@ Storie vere di sopravvivenza. Per ogni storia: carosello 1-7.jpg (1080x1350), re
 
 Modelli: `modelli/font.py` crea i caratteri, `run.py r` disegna il Reel (p.mp4), `au.py` l'audio (a.wav), `car.py` il carosello. Servono cairocffi, opencv, scipy e ffmpeg.
 
+Per le storie nuove usare `modelli/motore`: un file per storia (m33, a13, s16), poi `UV=<storia> python3 run.py still s.png` per il controllo, `run.py r` per il video, `car.py <storia>`, `au.py <storia>` e `pack.sh`.
+
 ## Regole per i testi
+- Le persone si possono nominare: solo fatti, nessun giudizio su di loro.
 - Niente accuse o dubbi sull'onestà di persone identificabili, nemmeno citando altri.
 - Solo fatti pubblicati da più fonti; ciò che viene solo dal protagonista si scrive "racconterà di...".
 - Niente domande del tipo "gli credi?". Domande solo su cosa farebbe chi guarda.
