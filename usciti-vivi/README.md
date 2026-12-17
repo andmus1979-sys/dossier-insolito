@@ -15,4 +15,4 @@ Per le storie nuove usare `modelli/motore`: un file per storia (m33, a13, s16), 
 - Casi con processi aperti o colpevoli presunti: esclusi.
 
 ## Calendario
-Un contenuto al giorno alle 18:00: un giorno il carosello, il giorno dopo il Reel della stessa storia.
+Un Reel al giorno alle 18:30, con il carosello della stessa storia alle 18:00. Il Reel racconta tutta la storia da solo e non rimanda al post: i caroselli quasi non raggiungono chi non segue il profilo. Finale: "Seguici e mandalo a un amico."

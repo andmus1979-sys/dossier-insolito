@@ -211,7 +211,7 @@ def s11(c,t):
     ox=t*70; sky(c,hx("2C7A66"),hx("F7C56A")); sun(c,540,1130,220,hx("FFE3A3")); canopy(c,111,1350,60,100,hx("3E8A68"),hx("5FA878"),ox*.4); ground(c,1480,G1,ox); girl(c,430,1500,230,t*6.2,False,.12); water(c,1520,1730,hx("E0A860"),hx("2A7E8A"),t,ox,CREAM); ground(c,1720,G0,ox*1.3,7)
     for i in range(4): fern(c,(i*430-ox*1.5)%1720-250,1790,240,t,G0,G1,i+5)
     lines(c,[("Tu avresti",395,94,CREAM,.1,0),("seguito l’acqua",495,94,CREAM,.1,0),("o aspettato aiuto?",595,94,INK,.1,0)],t)
-    a=ease((t-1.6)/.3); text(c,"Usciti Vivi",90,735+20*(1-a),64,CREAM,a); text(c,"Seguici: la storia completa è nel post.",90,795+20*(1-a),42,INK,a,False)
+    a=ease((t-1.6)/.3); text(c,"Usciti Vivi",90,735+20*(1-a),64,CREAM,a); text(c,"Seguici e mandalo a un amico.",90,795+20*(1-a),42,INK,a,False)
 SC=[(s1,3.2),(s2,3.6),(s3,3.7),(s4,4.0),(s5,3.8),(s6,3.6),(s7,3.7),(s8,3.5),(s9,3.9),(s10,3.8),(s11,4.5)]
 ST=[sum(d for _,d in SC[:i]) for i in range(len(SC))]; TOT=sum(d for _,d in SC); ST2,TOT2=ST,TOT
 GP,GN=B.GP,B.GN

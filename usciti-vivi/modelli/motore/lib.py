@@ -92,7 +92,7 @@ N0,N1,N2,N3,N4=hx("0C2438"),hx("123A55"),hx("1C5674"),hx("2F7E98"),hx("5FB0BC")
 def ride(x,t,y,seed,A,L,sp): a=swell(x-60,t,seed,A,L,sp); b=swell(x+60,t,seed,A,L,sp); return y+(a+b)/2,math.atan2(b-a,120)
 
 def brand(c,t,col=INK,t0=1.7):
-    a=ease((t-t0)/.3); text(c,"Usciti Vivi",90,735+20*(1-a),64,CREAM,a); text(c,"Seguici: la storia completa è nel post.",90,795+20*(1-a),42,col,a,False)
+    a=ease((t-t0)/.3); text(c,"Usciti Vivi",90,735+20*(1-a),64,CREAM,a); text(c,"Seguici e mandalo a un amico.",90,795+20*(1-a),42,col,a,False)
 def wipe(c,t,seed=0): pass
 def stand(c,x,y,s,jac,pant=INK,skin=INK,hat=None,ph=None,arms=(.12,-.12),lean=0,hatc=None,pack=None,fl=1):
     """figura in piedi; y=piedi, s=altezza"""
