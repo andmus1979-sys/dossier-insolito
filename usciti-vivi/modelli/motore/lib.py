@@ -122,3 +122,12 @@ def ridge(c,y,seed,A,L,col,jag=0,ox=0):
     while x<W+40:
         yy=y+A*math.sin((x+ox)/L+ph)+A*.4*math.sin((x+ox)/(L*.37)+ph*2)+(R.uniform(-jag,jag) if jag else 0); c.line_to(x,yy); x+=26
     c.line_to(W+20,H+10); c.close_path(); c.set_source_rgb(*col); c.fill()
+def hookscene(fn,o,zoom=1.28,cx=540,cy=1250,sp=.55):
+    def h(c,t):
+        c.save(); sh=14*math.exp(-t*2.5); s=zoom+.05*t; c.translate(cx+sh*math.sin(t*53),cy+sh*math.cos(t*47)); c.scale(s,s); c.translate(-cx,-cy); fn(c,o+t*sp); c.restore()
+        g=C.LinearGradient(0,240,0,1080); g.add_color_stop_rgba(0,0,0,0,.62); g.add_color_stop_rgba(.7,0,0,0,.40); g.add_color_stop_rgba(1,0,0,0,0); c.rectangle(0,0,W,1080); c.set_source(g); c.fill()
+        f=max(0,1-t/.18)
+        if f>0: c.set_source_rgba(1,1,.92,.55*f); c.paint()
+    return h
+def addhook(TL,fn,o,lines,zoom=1.28,cy=1250,dur=1.7,sp=.55):
+    TL.insert(0,(hookscene(fn,o,zoom,540,cy,sp),1,0,[[(s,420+i*132,136 if len(s)<14 else 116 if len(s)<18 else 98,GOLD if i==len(lines)-1 else CREAM) for i,s in enumerate(lines)]],dur,0))

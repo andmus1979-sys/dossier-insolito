@@ -84,3 +84,5 @@ TL=[(s1,1,0,[[("60 ore",400,124,CREAM)],[("in fondo",520,112,CREAM),("al mare.",
 def WIPE(c,y):
     for x in range(0,W+20,20): c.line_to(x,y+50*math.sin(x/120)+18*math.sin(x/41))
 AU=dict(amb='cave',boom=(1,1.5),sea=(1,9),hits=[(6,.6,'tap')],maj=(8,9,10),still=(5,))
+
+HOOK=1; addhook(TL,s8,1.3,['30 metri', 'sott’acqua.', 'Una mano si muove.'],1.15,1300)

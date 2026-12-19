@@ -79,3 +79,5 @@ TL=[(s1,1,0,[[("72 giorni",400,118,CREAM)],[("tra le Ande,",520,110,CREAM),("nel
 (s10,1,0,[[("22 dicembre: i soccorsi.",400,78,CREAM)],[("In 16 sono vivi.",510,108,INK)]],None,.9),
 (s11,1,0,[[("Tu avresti",400,104,INK),("attraversato le Ande?",510,82,RDT)]],4.5,0)]
 AU=dict(amb='wind',boom=(2,.1),hits=[],maj=(8,9,10),still=(4,))
+
+HOOK=1; addhook(TL,s6,0.55,['A 3.600 metri,', 'una valanga', 'travolge l’aereo.'],1.15,1350)

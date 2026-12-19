@@ -68,3 +68,5 @@ TL=[(s1,1,0,[[("Sola nell’Artico.",400,104,CREAM)],[("Con un gatto.",520,108,G
 (s10,1,0,[[("Ada è salva.",400,114,CREAM)],[("E anche il gatto.",515,96,INK)]],None,.9),
 (s11,1,0,[[("Tu avresti resistito",400,90,INK),("da solo?",505,104,RDT)]],4.5,0)]
 AU=dict(amb='wind',boom=(4,.1),bg=.12,sea=(1,8),hits=[(8,.5,'horn')],maj=(8,9,10),still=(5,))
+
+HOOK=1; addhook(TL,s8,1.0,['Sola nell’Artico.', 'Fuori dalla tenda,', 'un orso polare.'],1.25,1450)

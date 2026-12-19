@@ -1,6 +1,12 @@
 import sys,os; N=sys.argv[1]; os.environ['UV']=N
 import numpy as np, scipy.signal as S, scipy.io.wavfile as W, run
-A_=run.v.AU; sr=48000; T=run.TOT2; n=int(T*sr); t=np.arange(n)/sr; r=np.random.default_rng(len(N)+ord(N[0])); ST=run.ST2; A=ST+[T]
+A_=dict(run.v.AU); HK=getattr(run.v,'HOOK',0)
+if HK:
+    for k in('maj','still','sea'):
+        if k in A_: A_[k]=tuple(i+1 for i in A_[k])
+    A_['boom']=(A_['boom'][0]+1,A_['boom'][1]); A_['hits']=[(i+1,o,ty) for i,o,ty in A_['hits']]
+    if 'rumble' in A_: A_['rumble']+=1
+sr=48000; T=run.TOT2; n=int(T*sr); t=np.arange(n)/sr; r=np.random.default_rng(len(N)+ord(N[0])); ST=run.ST2; A=ST+[T]
 def bp(x,a,b): return S.sosfilt(S.butter(2,[a,b],'band',fs=sr,output='sos'),x)
 def gate(ks,f=.4):
     e=np.zeros(n)
@@ -21,7 +27,7 @@ def note(f,d,a=.01,dec=1.,h=(1,.4,.15)):
 def pad(f,t0,t1,g):
     d=t1-t0; q=np.arange(int(d*sr))/sr; e=np.minimum(1,q/1.1)*np.minimum(1,(d-q)/1.1)
     add(t0,e*sum(np.sin(2*np.pi*f*m*q*(1+dt)+p)*k for m,k in((1,1),(2,.35),(3,.12)) for dt,p in((.0015,0),(-.0015,1))),g)
-tr={'m33':1.0,'a13':2**(2/12),'s16':2**(-2/12),'an72':2**(1/12),'ok13':2**(-3/12),'ada23':2**(3/12)}[N]; mi=[(73.4,110,146.8,174.6),(58.3,87.3,116.5,174.6),(65.4,98,130.8,155.6),(73.4,110,164.8)]; ma=[(87.3,130.8,174.6,220),(98,146.8,196,246.9),(73.4,110,146.8,185)]
+tr={'m33':1.0,'a13':2**(2/12),'s16':2**(-2/12),'an72':2**(1/12),'ok13':2**(-3/12),'ada23':2**(3/12),'th18':2**(-1/12),'pl42':2**(4/12),'js85':2**(-4/12)}.get(N,1.0); mi=[(73.4,110,146.8,174.6),(58.3,87.3,116.5,174.6),(65.4,98,130.8,155.6),(73.4,110,164.8)]; ma=[(87.3,130.8,174.6,220),(98,146.8,196,246.9),(73.4,110,146.8,185)]
 a=0;m=0
 while a<11:
     b=min(11,a+1 if a in maj or a+1 in maj else a+2); C_=ma[m%3] if a in maj else mi[m%4]; m+=1
@@ -29,7 +35,7 @@ while a<11:
     a=b
 q=np.arange(int(.35*sr))/sr; kick=np.sin(2*np.pi*(48*q+6*(1-np.exp(-q*30))))*np.exp(-q/.09); b=0
 bk,bt=A_['boom']; B=ST[bk]+bt; quiet=lambda x: B-.3<x<B+1.5 or any(A[k]<x<A[k+1] for k in still)
-step={'m33':.42,'a13':.375,'s16':.46,'an72':.43,'ok13':.48,'ada23':.45}[N]; i=0
+step={'m33':.42,'a13':.375,'s16':.46,'an72':.43,'ok13':.48,'ada23':.45,'th18':.44,'pl42':.47,'js85':.43}.get(N,.45); i=0
 D=np.array([293.7,349.2,440,523.3,440,349.2])*tr; G=np.array([349.2,440,523.3,698.5,523.3,440])*tr
 while b<T-2:
     if not quiet(b):
@@ -48,5 +54,7 @@ for k,o,typ in A_['hits']:
     if typ=='beep':
         for j in range(2): z=np.arange(int(.14*sr))/sr; add(A[k]+o+j*.9,np.sin(2*np.pi*(1318 if j else 988)*z)*np.sin(np.pi*z/.14)**.5,.05,.4-.8*j)
     if typ=='horn': z=np.arange(int(2.2*sr))/sr; add(A[k]+o,sum(np.sin(2*np.pi*f*z)*g for f,g in((98,1),(146.8,.8),(196,.5),(294,.2)))*np.minimum(1,z/.12)*np.minimum(1,(2.2-z)/.6),.12)
+if HK:
+    q=np.arange(int(1.6*sr))/sr; add(0,np.sin(2*np.pi*(36*q+8*(1-np.exp(-q*20))))*np.exp(-q/.5)+bp(r.normal(0,1,len(q)),80,2400)*np.exp(-q/.12)*.8,.9)
 out/=np.abs(out).max(); out=np.tanh(out*1.5); out*=np.minimum(1,(T-t)/1.2)[:,None]
 W.write(f"{N}.wav",sr,(out/np.abs(out).max()*.8*32767).astype(np.int16))

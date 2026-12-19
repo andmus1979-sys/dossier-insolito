@@ -107,3 +107,5 @@ def WIPE(c,y):
     R=random.Random(6); x=0
     while x<W+30: c.line_to(x,y+R.uniform(-90,50)); x+=R.uniform(60,150)
 AU=dict(amb='wind',boom=(2,.3),sea=(4,5,6,8),hits=[(8,.5,'horn')],maj=(8,9,10),still=(3,))
+
+HOOK=1; addhook(TL,s3,2.2,['La nave affonda', 'nel ghiaccio.', 'Sono in 28.'],1.2,1300)
