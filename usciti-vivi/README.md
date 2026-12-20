@@ -15,7 +15,7 @@ Per le storie nuove usare `modelli/motore`: un file per storia (m33, a13, s16), 
 - Casi con processi aperti o colpevoli presunti: esclusi.
 
 ## Calendario
-Un Reel al giorno alle 18:30, con il carosello della stessa storia alle 18:00. Il Reel racconta tutta la storia da solo e non rimanda al post: i caroselli quasi non raggiungono chi non segue il profilo. Finale: "Seguici e mandalo a un amico."
+SOLO Reel, niente caroselli (decisione di Andrea, 20 dicembre 2026): i caroselli non raggiungevano quasi nessuno. Un Reel al giorno alle 18:30. Il Reel racconta tutta la storia da solo. Finale: "Seguici e mandalo a un amico."
 
 ## Inizio dei Reel
 I primi 3 secondi decidono tutto: con un paesaggio calmo il 57-65% salta il video. Ogni Reel parte con 1,7 secondi forti (addhook in lib.py): il momento più drammatico, ingrandito e in movimento, con 2-3 righe grandi già visibili dal primo fotogramma. La copertina è presa a 1,1 secondi.
