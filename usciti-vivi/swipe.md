@@ -22,4 +22,4 @@ In italiano: quasi nessun concorrente.
 - 61 "Your partner cuts the rope. You're still alive at the bottom." (Joe Simpson)
 
 ## Decisione
-Il 23-26 dicembre restano i Reel interi già programmati, così abbiamo un confronto. Dal 27 dicembre si passa al formato in 2 parti su entrambi i profili: Koepcke, Poon Lim e Joe Simpson.
+Il 23-26 dicembre restano i Reel interi già programmati, così abbiamo un confronto. Dal 27 dicembre si passa al formato in 2 parti su entrambi i profili, con storie NUOVE (Koepcke, Poon Lim e Joe Simpson escono già interi fino al 29). Gli inizi qui sopra servono da modello: seconda persona, momento peggiore, finale nascosto.
